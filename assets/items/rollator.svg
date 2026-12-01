@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img">
+<title>Rollator walker with seat, side view</title>
+<style>
+.o{fill:none;stroke:#15122E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#15122E;stroke-width:1.4;stroke-linecap:round}
+.f{stroke:#15122E;stroke-width:3;stroke-linejoin:round}
+.b{fill:#5B47F5}.m{fill:#E2DDFF}.p{fill:#FFFFFF}.s{fill:#D9D5EE}.y{fill:#FFB38A}
+.hl{fill:none;stroke:#9C8FFF;stroke-width:2;stroke-linecap:round}
+</style>
+<ellipse cx="112" cy="148" rx="70" ry="5" fill="#15122E" opacity=".12"/>
+<circle class="f p" cx="62" cy="134" r="12"/><circle class="f s" cx="62" cy="134" r="2.5"/><circle class="f p" cx="164" cy="134" r="12"/><circle class="f s" cx="164" cy="134" r="2.5"/><path class="o" d="M62 134L132 36"/><path class="o" d="M164 134L140 58"/><path class="o" d="M130 36h20" stroke-width="5"/><path class="o" d="M134 41q14 6 18-2"/><path class="t" d="M150 40q8 30 2 60t10 30"/><rect class="f b" x="92" y="82" width="60" height="8" rx="3"/><rect class="f p" x="98" y="96" width="42" height="22" rx="2"/><path class="t" d="M104 98v18"/><path class="t" d="M110 98v18"/><path class="t" d="M116 98v18"/><path class="t" d="M122 98v18"/><path class="t" d="M128 98v18"/><path class="t" d="M134 98v18"/></svg>

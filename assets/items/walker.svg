@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img">
+<title>Two-wheeled walker, side view</title>
+<style>
+.o{fill:none;stroke:#15122E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#15122E;stroke-width:1.4;stroke-linecap:round}
+.f{stroke:#15122E;stroke-width:3;stroke-linejoin:round}
+.b{fill:#5B47F5}.m{fill:#E2DDFF}.p{fill:#FFFFFF}.s{fill:#D9D5EE}.y{fill:#FFB38A}
+.hl{fill:none;stroke:#9C8FFF;stroke-width:2;stroke-linecap:round}
+</style>
+<ellipse cx="112" cy="148" rx="60" ry="5" fill="#15122E" opacity=".12"/>
+<circle class="f p" cx="70" cy="138" r="8"/><circle class="f s" cx="70" cy="138" r="2.5"/><path class="o" d="M70 130L86 40M150 144L136 40"/><path class="o" d="M86 40h50" stroke-width="4"/><path class="o" d="M78 86h66"/><path class="o" d="M74 112h74"/><circle class="t" cx="82" cy="60" r="1.3"/><circle class="t" cx="82" cy="68" r="1.3"/><circle class="t" cx="140" cy="60" r="1.3"/><circle class="t" cx="140" cy="68" r="1.3"/><rect class="f b" x="80" y="34" width="14" height="10" rx="4"/><rect class="f b" x="128" y="34" width="14" height="10" rx="4"/><path class="o" d="M144 144h12" stroke-width="6"/></svg>

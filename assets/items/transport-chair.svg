@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img">
+<title>Transport chair, side view</title>
+<style>
+.o{fill:none;stroke:#15122E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#15122E;stroke-width:1.4;stroke-linecap:round}
+.f{stroke:#15122E;stroke-width:3;stroke-linejoin:round}
+.b{fill:#5B47F5}.m{fill:#E2DDFF}.p{fill:#FFFFFF}.s{fill:#D9D5EE}.y{fill:#FFB38A}
+.hl{fill:none;stroke:#9C8FFF;stroke-width:2;stroke-linecap:round}
+</style>
+<ellipse cx="124" cy="148" rx="86" ry="5" fill="#15122E" opacity=".12"/>
+<circle class="f p" cx="160" cy="128" r="18"/><path class="t" d="M160 128L171.0 128.0"/><path class="t" d="M160 128L167.8 135.8"/><path class="t" d="M160 128L160.0 139.0"/><path class="t" d="M160 128L152.2 135.8"/><path class="t" d="M160 128L149.0 128.0"/><path class="t" d="M160 128L152.2 120.2"/><path class="t" d="M160 128L160.0 117.0"/><path class="t" d="M160 128L167.8 120.2"/><circle class="f s" cx="160" cy="128" r="2.5"/><path class="o" d="M88 94L80 120"/><circle class="f p" cx="76" cy="136" r="10"/><circle class="f s" cx="76" cy="136" r="2.5"/><path class="o" d="M90 96L66 128"/><path class="o" d="M52 129h18" stroke-width="4"/><path class="o" d="M84 94h82"/><path class="o" d="M164 94L160 128"/><rect class="f b" x="86" y="84" width="76" height="10" rx="4"/><path class="f b" d="M154 42l12-3 -4 55h-10z"/><path class="o" d="M162 94L169 35"/><path class="o" d="M168 35h15" stroke-width="5"/><path class="o" d="M104 72h58"/><path class="o" d="M108 72v12"/><path class="o" d="M178 110l6 6" /><path class="hl" d="M92 87h40"/></svg>

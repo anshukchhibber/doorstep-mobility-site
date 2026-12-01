@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img">
+<title>Tub transfer bench across a bathtub wall, side view</title>
+<style>
+.o{fill:none;stroke:#15122E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#15122E;stroke-width:1.4;stroke-linecap:round}
+.f{stroke:#15122E;stroke-width:3;stroke-linejoin:round}
+.b{fill:#5B47F5}.m{fill:#E2DDFF}.p{fill:#FFFFFF}.s{fill:#D9D5EE}.y{fill:#FFB38A}
+.hl{fill:none;stroke:#9C8FFF;stroke-width:2;stroke-linecap:round}
+</style>
+<ellipse cx="120" cy="148" rx="90" ry="5" fill="#15122E" opacity=".12"/>
+<path class="f p" d="M118 146V92h96v54z" stroke-dasharray="0"/><path class="t" d="M126 100h80"/><path class="o" d="M44 142L52 92M100 142L96 92M140 142L146 92M196 142L190 92"/><path class="o" d="M40 142h12M94 142h12M134 142h12M184 142h12" stroke-width="5"/><rect class="f b" x="38" y="82" width="164" height="11" rx="4"/><circle cx="56" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="68" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="80" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="92" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="104" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="116" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="128" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="140" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="152" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="164" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="176" cy="87.5" r="1.8" fill="#FFFFFF"/><circle cx="188" cy="87.5" r="1.8" fill="#FFFFFF"/><path class="o" d="M120 82L124 40"/><rect class="f b" x="114" y="38" width="16" height="30" rx="5" transform="rotate(5 122 53)"/><path class="o" d="M52 64h32M56 64v18"/></svg>

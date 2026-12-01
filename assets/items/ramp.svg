@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img">
+<title>Portable folding ramp up to a front step, side view</title>
+<style>
+.o{fill:none;stroke:#15122E;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#15122E;stroke-width:1.4;stroke-linecap:round}
+.f{stroke:#15122E;stroke-width:3;stroke-linejoin:round}
+.b{fill:#5B47F5}.m{fill:#E2DDFF}.p{fill:#FFFFFF}.s{fill:#D9D5EE}.y{fill:#FFB38A}
+.hl{fill:none;stroke:#9C8FFF;stroke-width:2;stroke-linecap:round}
+</style>
+<ellipse cx="120" cy="148" rx="100" ry="5" fill="#15122E" opacity=".12"/>
+<rect class="f m" x="150" y="110" width="72" height="36"/><path class="t" d="M150 122h72M150 134h72M186 110v12M168 122v12M204 122v12M186 134v12"/><path class="o" d="M208 110V40"/><path class="t" d="M214 40v70"/><path class="f b" d="M26 146L152 108v7L34 146z"/><path class="t" d="M48 140.6l3 6" stroke="#FFFFFF"/><path class="t" d="M62 136.4l3 6" stroke="#FFFFFF"/><path class="t" d="M76 132.2l3 6" stroke="#FFFFFF"/><path class="t" d="M90 128.0l3 6" stroke="#FFFFFF"/><path class="t" d="M104 123.8l3 6" stroke="#FFFFFF"/><path class="t" d="M118 119.6l3 6" stroke="#FFFFFF"/><path class="t" d="M132 115.4l3 6" stroke="#FFFFFF"/><circle class="f s" cx="90" cy="128" r="3"/><path class="o" d="M20 146h132" /></svg>

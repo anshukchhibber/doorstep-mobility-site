@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doorstepmobility.com/sitemap.xml
